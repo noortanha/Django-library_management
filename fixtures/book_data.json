@@ -1,0 +1,154 @@
+[
+{
+"model": "accounts.author",
+"pk": 1,
+"fields": {"name": "J.K. Rowling", "biography": "British author, best known for Harry Potter.", "joined_at": "2025-11-26T10:00:00Z"}
+},
+{
+"model": "accounts.author",
+"pk": 2,
+"fields": {"name": "George R.R. Martin", "biography": "American fantasy novelist, Game of Thrones.", "joined_at": "2025-11-26T10:30:00Z"}
+},
+{
+"model": "accounts.author",
+"pk": 3,
+"fields": {"name": "J.R.R. Tolkien", "biography": "English writer, creator of Middle-earth.", "joined_at": "2025-11-26T11:00:00Z"}
+},
+{
+"model": "accounts.author",
+"pk": 4,
+"fields": {"name": "Isaac Asimov", "biography": "Science fiction author, known for Foundation.", "joined_at": "2025-11-26T11:30:00Z"}
+},
+{
+"model": "accounts.author",
+"pk": 5,
+"fields": {"name": "Agatha Christie", "biography": "Famous mystery writer.", "joined_at": "2025-11-26T12:00:00Z"}
+},
+
+{
+"model": "library.category",
+"pk": 1,
+"fields": {"name": "Fantasy", "description": "Books with magical worlds and characters."}
+},
+{
+"model": "library.category",
+"pk": 2,
+"fields": {"name": "Science Fiction", "description": "Fiction based on futuristic science and tech."}
+},
+{
+"model": "library.category",
+"pk": 3,
+"fields": {"name": "Mystery", "description": "Suspense and detective stories."}
+},
+{
+"model": "library.category",
+"pk": 4,
+"fields": {"name": "Romance", "description": "Love and relationship stories."}
+},
+{
+"model": "library.category",
+"pk": 5,
+"fields": {"name": "Horror", "description": "Scary and thrilling books."}
+},
+
+{
+"model": "library.books",
+"pk": 1,
+"fields": {"title": "Harry Potter 1", "author": [1], "category": 1, "ISBN": "9780001", "status": true, "total_copies": 5}
+},
+{
+"model": "library.books",
+"pk": 2,
+"fields": {"title": "Harry Potter 2", "author": [1], "category": 1, "ISBN": "9780002", "status": true, "total_copies": 4}
+},
+{
+"model": "library.books",
+"pk": 3,
+"fields": {"title": "A Game of Thrones 1", "author": [2], "category": 1, "ISBN": "9780003", "status": true, "total_copies": 3}
+},
+{
+"model": "library.books",
+"pk": 4,
+"fields": {"title": "A Game of Thrones 2", "author": [2], "category": 1, "ISBN": "9780004", "status": true, "total_copies": 2}
+},
+{
+"model": "library.books",
+"pk": 5,
+"fields": {"title": "The Hobbit", "author": [3], "category": 1, "ISBN": "9780005", "status": true, "total_copies": 6}
+},
+{
+"model": "library.books",
+"pk": 6,
+"fields": {"title": "The Lord of the Rings", "author": [3], "category": 1, "ISBN": "9780006", "status": true, "total_copies": 5}
+},
+{
+"model": "library.books",
+"pk": 7,
+"fields": {"title": "Foundation 1", "author": [4], "category": 2, "ISBN": "9780007", "status": true, "total_copies": 4}
+},
+{
+"model": "library.books",
+"pk": 8,
+"fields": {"title": "Foundation 2", "author": [4], "category": 2, "ISBN": "9780008", "status": true, "total_copies": 4}
+},
+{
+"model": "library.books",
+"pk": 9,
+"fields": {"title": "Murder on the Orient Express", "author": [5], "category": 3, "ISBN": "9780009", "status": true, "total_copies": 3}
+},
+{
+"model": "library.books",
+"pk": 10,
+"fields": {"title": "And Then There Were None", "author": [5], "category": 3, "ISBN": "9780010", "status": true, "total_copies": 2}
+},
+{
+"model": "library.books",
+"pk": 11,
+"fields": {"title": "Romantic Story 1", "author": [1], "category": 4, "ISBN": "9780011", "status": true, "total_copies": 5}
+},
+{
+"model": "library.books",
+"pk": 12,
+"fields": {"title": "Romantic Story 2", "author": [2], "category": 4, "ISBN": "9780012", "status": true, "total_copies": 3}
+},
+{
+"model": "library.books",
+"pk": 13,
+"fields": {"title": "Horror Tale 1", "author": [3], "category": 5, "ISBN": "9780013", "status": true, "total_copies": 4}
+},
+{
+"model": "library.books",
+"pk": 14,
+"fields": {"title": "Horror Tale 2", "author": [4], "category": 5, "ISBN": "9780014", "status": true, "total_copies": 4}
+},
+{
+"model": "library.books",
+"pk": 15,
+"fields": {"title": "Mixed Story 1", "author": [1,2], "category": 1, "ISBN": "9780015", "status": true, "total_copies": 5}
+},
+{
+"model": "library.books",
+"pk": 16,
+"fields": {"title": "Mixed Story 2", "author": [3,4], "category": 2, "ISBN": "9780016", "status": true, "total_copies": 4}
+},
+{
+"model": "library.books",
+"pk": 17,
+"fields": {"title": "Mixed Story 3", "author": [2,5], "category": 3, "ISBN": "9780017", "status": true, "total_copies": 3}
+},
+{
+"model": "library.books",
+"pk": 18,
+"fields": {"title": "Mixed Story 4", "author": [1,3], "category": 4, "ISBN": "9780018", "status": true, "total_copies": 2}
+},
+{
+"model": "library.books",
+"pk": 19,
+"fields": {"title": "Mixed Story 5", "author": [4,5], "category": 5, "ISBN": "9780019", "status": true, "total_copies": 6}
+},
+{
+"model": "library.books",
+"pk": 20,
+"fields": {"title": "Epic Story", "author": [1,2,3,4,5], "category": 1, "ISBN": "9780020", "status": true, "total_copies": 10}
+}
+]
